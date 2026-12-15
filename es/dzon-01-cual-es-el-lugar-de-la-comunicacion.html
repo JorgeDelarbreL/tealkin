@@ -10,255 +10,93 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>¿Cuál es el lugar de la comunicación? — Dzon · TealKin</title>
-<meta name="description" content="Entender cuál es el lugar de la comunicación en el mundo profesional ha sido una de mis principales incógnitas. Una reflexión desde 14 años en el campo.">
+<title>¿Cuál es el lugar de la comunicación? — Dzon — TealKin</title>
+<meta name="description" content="Todo parece ser comunicación en las empresas. Pero entonces, ¿para qué está el de comunicación? Sobre la ambigüedad del rol y dónde está su verdadero valor.">
 <link rel="canonical" href="https://tealkin.com/es/dzon-01-cual-es-el-lugar-de-la-comunicacion">
-<link rel="alternate" hreflang="es" href="https://tealkin.com/es/dzon-01-cual-es-el-lugar-de-la-comunicacion">
 <link rel="alternate" hreflang="en" href="https://tealkin.com/dzon-01-what-is-the-place-of-communications">
+<link rel="alternate" hreflang="es" href="https://tealkin.com/es/dzon-01-cual-es-el-lugar-de-la-comunicacion">
 <link rel="alternate" hreflang="x-default" href="https://tealkin.com/dzon-01-what-is-the-place-of-communications">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --teal: #1a9b8c; --teal-light: #2dbfad; --teal-deep: #0d6b60;
-    --ink: #0f1410; --ink-soft: #0a1210; --mist: #8a9e98; --white: #fdfcfa;
-    --font-display: 'Cormorant Garamond', Georgia, serif;
-    --font-body: 'DM Sans', system-ui, sans-serif;
-  }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { font-family: var(--font-body); background: var(--ink); color: var(--white); overflow-x: hidden; }
-
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; padding: 1.5rem 4rem; display: flex; align-items: center; justify-content: space-between; background: rgba(15,20,16,0.9); backdrop-filter: blur(12px); border-bottom: 0.5px solid rgba(255,255,255,0.06); transition: background 0.4s; }
-  .nav-logo { font-family: var(--font-display); font-size: 22px; font-weight: 300; letter-spacing: 0.12em; color: var(--white); text-decoration: none; flex-shrink: 0; }
-  .nav-logo span { color: var(--teal-light); }
-  .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
-  .nav-links a { font-size: 12px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); text-decoration: none; transition: color 0.3s; }
-  .nav-links a:hover, .nav-links a.active { color: var(--white); }
-  .nav-soon { font-size: 12px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.2); cursor: default; display: flex; align-items: center; gap: 5px; }
-  .nav-soon-badge { font-size: 7px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(45,191,173,0.4); border: 0.5px solid rgba(45,191,173,0.2); padding: 2px 5px; border-radius: 1px; }
-  .nav-right { display: flex; align-items: center; gap: 1.5rem; }
-  .lang-toggle { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); text-decoration: none; border: 0.5px solid rgba(255,255,255,0.15); padding: 4px 10px; border-radius: 2px; transition: all 0.3s; }
-  .lang-toggle:hover { color: var(--white); border-color: rgba(255,255,255,0.3); }
-  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
-  .nav-hamburger span { display: block; width: 22px; height: 1px; background: var(--mist); transition: all 0.3s; }
-  .nav-hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4px, 4px); }
-  .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-  .nav-hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(4px, -4px); }
-  .nav-mobile { display: none; position: fixed; top: 64px; left: 0; right: 0; z-index: 190; background: rgba(10,18,12,0.98); backdrop-filter: blur(16px); padding: 2rem; flex-direction: column; gap: 0; border-bottom: 0.5px solid rgba(255,255,255,0.06); }
-  .nav-mobile.open { display: flex; }
-  .nav-mobile a, .nav-mobile .nav-mobile-soon { display: block; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); text-decoration: none; padding: 1rem 0; border-bottom: 0.5px solid rgba(255,255,255,0.05); transition: color 0.3s; }
-  .nav-mobile a:hover { color: var(--white); }
-  .nav-mobile .nav-mobile-soon { color: rgba(255,255,255,0.2); cursor: default; display: flex; align-items: center; gap: 8px; }
-
-  .article-hero { padding: 9rem 4rem 4rem; border-bottom: 0.5px solid rgba(255,255,255,0.06); max-width: 860px; }
-  .article-back { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mist); text-decoration: none; margin-bottom: 2.5rem; transition: color 0.3s; }
-  .article-back:hover { color: var(--white); }
-  .article-back::before { content: '←'; font-size: 14px; }
-  .article-eyebrow { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 12px; }
-  .article-eyebrow::before { content: ''; width: 24px; height: 0.5px; background: var(--teal-light); }
-  .article-title { font-family: var(--font-display); font-size: clamp(40px, 6vw, 72px); font-weight: 300; line-height: 1.05; color: var(--white); margin-bottom: 2rem; }
-  .article-title em { font-style: italic; color: var(--teal-light); }
-  .article-meta { display: flex; align-items: center; gap: 2rem; }
-  .meta-author { font-size: 13px; color: var(--white); font-weight: 400; }
-  .meta-date { font-size: 12px; color: var(--mist); }
-  .meta-sep { width: 1px; height: 14px; background: rgba(255,255,255,0.15); }
-
-  .article-body { padding: 5rem 4rem; display: grid; grid-template-columns: 1fr 320px; gap: 6rem; align-items: start; max-width: 1100px; }
-  .prose { font-size: 16px; font-weight: 300; line-height: 1.95; color: rgba(255,255,255,0.82); }
-  .prose p { margin-bottom: 1.5rem; }
-  .prose p:last-child { margin-bottom: 0; }
-  .article-sidebar { position: sticky; top: 7rem; }
-  .sidebar-block { border-top: 0.5px solid rgba(255,255,255,0.08); padding-top: 1.5rem; margin-bottom: 2.5rem; }
-  .sidebar-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mist); margin-bottom: 1rem; }
-  .sidebar-author-name { font-family: var(--font-display); font-size: 20px; font-weight: 300; color: var(--white); margin-bottom: 4px; }
-  .sidebar-author-name em { font-style: italic; color: var(--teal-light); }
-  .sidebar-author-role { font-size: 12px; color: var(--mist); margin-bottom: 1rem; line-height: 1.5; }
-  .sidebar-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-  .sidebar-tag { font-size: 11px; color: var(--mist); border: 0.5px solid rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 2px; }
-  .sidebar-back { display: block; margin-top: 2rem; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); text-decoration: none; transition: color 0.3s; border-top: 0.5px solid rgba(255,255,255,0.08); padding-top: 1.5rem; }
-  .sidebar-back:hover { color: var(--white); }
-
-  .article-footer { padding: 4rem; border-top: 0.5px solid rgba(255,255,255,0.06); background: var(--ink-soft); }
-  .af-label { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 1rem; display: flex; align-items: center; gap: 12px; }
-  .af-label::before { content: ''; width: 24px; height: 0.5px; background: var(--teal-light); }
-  .af-title { font-family: var(--font-display); font-size: 28px; font-weight: 300; color: var(--white); margin-bottom: 2rem; }
-  .af-title em { font-style: italic; color: var(--teal-light); }
-  .af-back { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--mist); text-decoration: none; border: 0.5px solid rgba(255,255,255,0.1); padding: 10px 20px; border-radius: 2px; transition: all 0.3s; }
-  .af-back:hover { color: var(--white); border-color: rgba(255,255,255,0.3); }
-
-  footer { background: var(--ink); padding: 2.5rem 4rem; display: flex; align-items: center; justify-content: space-between; border-top: 0.5px solid rgba(255,255,255,0.06); }
-  .footer-logo { font-family: var(--font-display); font-size: 18px; font-weight: 300; letter-spacing: 0.1em; color: var(--white); text-decoration: none; }
-  .footer-logo span { color: var(--teal-light); }
-  .footer-copy { font-size: 12px; color: var(--mist); }
-  .footer-tagline { font-size: 11px; color: var(--mist); font-family: var(--font-display); font-style: italic; }
-
-  @media (max-width: 900px) {
-    nav { padding: 1.25rem 1.5rem; }
-    .nav-links { display: none; }
-    .nav-hamburger { display: flex; }
-    .article-hero { padding: 7rem 2rem 3rem; }
-    .article-body { grid-template-columns: 1fr; padding: 3rem 2rem; gap: 3rem; }
-    .article-sidebar { position: static; }
-    .article-footer { padding: 3rem 2rem; }
-    footer { padding: 2rem; flex-direction: column; gap: 1rem; text-align: center; }
-    .footer-tagline { display: none; }
-  }
-</style>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="TealKin">
-<meta property="og:title" content="¿Cuál es el lugar de la comunicación? — Dzon · TealKin">
-<meta property="og:description" content="Entender cuál es el lugar de la comunicación en el mundo profesional ha sido una de mis principales incógnitas. Una reflexión desde 14 años en el campo.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="¿Cuál es el lugar de la comunicación?">
+<meta property="og:description" content="Sobre la ambigüedad del rol de comunicación y dónde está su verdadero valor.">
 <meta property="og:url" content="https://tealkin.com/es/dzon-01-cual-es-el-lugar-de-la-comunicacion">
 <meta property="og:image" content="https://tealkin.com/img/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="es_MX">
-<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="¿Cuál es el lugar de la comunicación? — Dzon · TealKin">
-<meta name="twitter:description" content="Entender cuál es el lugar de la comunicación en el mundo profesional ha sido una de mis principales incógnitas. Una reflexión desde 14 años en el campo.">
-<meta name="twitter:image" content="https://tealkin.com/img/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/read.css">
 <script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "Article",
- "headline": "¿Cuál es el lugar de la comunicación?",
- "inLanguage": "es",
- "datePublished": "2026-05-15",
- "author": {
-  "@type": "Organization",
-  "name": "TealKin",
-  "url": "https://tealkin.com"
- },
- "publisher": {
-  "@type": "Organization",
-  "name": "TealKin",
-  "logo": {
-   "@type": "ImageObject",
-   "url": "https://tealkin.com/img/og-image.jpg"
-  }
- },
- "image": "https://tealkin.com/img/og-image.jpg",
- "mainEntityOfPage": "https://tealkin.com/es/dzon-01-cual-es-el-lugar-de-la-comunicacion"
-}
+{"@context":"https://schema.org","@type":"Article","headline":"¿Cuál es el lugar de la comunicación?","inLanguage":"es","datePublished":"2026-05-01","author":{"@type":"Person","name":"Jorge Delarbre"},"publisher":{"@type":"Organization","name":"TealKin"},"mainEntityOfPage":"https://tealkin.com/es/dzon-01-cual-es-el-lugar-de-la-comunicacion","image":"https://tealkin.com/img/og-image.jpg"}
 </script>
+<style>.htag.topic{background:rgba(45,191,173,.14);color:var(--teal);border:1px solid rgba(45,191,173,.35)}</style>
 </head>
 <body>
-
-<!-- ── NAV ── -->
-<nav id="main-nav">
-  <a href="/es/" class="nav-logo">Teal<span>Kin</span></a>
-  <ul class="nav-links">
-    <li><a href="/es/dzon" class="active">Dzon</a></li>
+<nav>
+  <a href="/es/" class="logo">Teal<b>Kin</b></a>
+  <ul class="nav-l">
     <li><a href="/es/lab">Lab</a></li>
-    <li><a href="/es/areas">Áreas</a></li>
+    <li><a href="/es/dzon" class="active">Dzon</a></li>
     <li><a href="/es/cases">Casos</a></li>
+    <li><a href="/es/areas">Áreas</a></li>
     <li><a href="/es/about">Nosotros</a></li>
   </ul>
-  <div class="nav-right">
-    <a href="/dzon-01-what-is-the-place-of-communications" class="lang-toggle" onclick="localStorage.setItem('tk-lang','en')">EN</a>
-    <button class="nav-hamburger" id="hamburger" aria-label="Menú">
-      <span></span><span></span><span></span>
-    </button>
+  <div class="nav-r">
+    <a href="/dzon-01-what-is-the-place-of-communications" class="lang">EN</a>
+    <button class="burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
   </div>
 </nav>
-
-<div class="nav-mobile" id="nav-mobile">
-  <a href="/es/dzon">Dzon</a>
-  <a href="/es/lab">Lab</a>
-  <a href="/es/areas">Áreas</a>
-  <a href="/es/cases">Casos</a>
-  <a href="/es/about">Nosotros</a>
-  <a href="/dzon-01-what-is-the-place-of-communications" style="color:var(--teal-light)" onclick="localStorage.setItem('tk-lang','en')">EN →</a>
+<div class="mobile" id="mobile">
+  <a href="/es/lab">Lab</a><a href="/es/dzon">Dzon</a><a href="/es/cases">Casos</a><a href="/es/areas">Áreas</a><a href="/es/about">Nosotros</a><a href="/dzon-01-what-is-the-place-of-communications" style="color:var(--teal)">EN →</a>
 </div>
-
-<!-- ── ARTICLE HERO ── -->
-<section class="article-hero">
-  <a href="/es/dzon" class="article-back">Dzon</a>
-  <p class="article-eyebrow">Entrada 01 · Comunicación estratégica</p>
-  <h1 class="article-title">¿Cuál es el lugar de la <em>comunicación?</em></h1>
-  <div class="article-meta">
-    <span class="meta-author">Jorge Delarbre</span>
-    <span class="meta-sep"></span>
-    <span class="meta-date">Mayo 2026</span>
+<header class="hero">
+  <div class="hero-photo" style="background-image:url(/assets/dzon-poster.jpg)"></div>
+  <canvas id="net"></canvas>
+  <div class="hero-in">
+    <div class="hero-tags"><span class="htag topic">Comunicación corporativa</span></div>
+    <div class="hero-meta">Dzon · Jorge Delarbre · Mayo 2026</div>
+    <h1>¿Cuál es el lugar<br>de la comunicación?</h1>
+    <p class="lede">Todo parece ser comunicación en las empresas. Pero entonces, ¿para qué está el de comunicación? Una reflexión sobre la ambigüedad del rol y dónde está su verdadero valor.</p>
   </div>
-</section>
-
-<!-- ── ARTICLE BODY ── -->
-<div class="article-body">
-  <article class="prose">
-    <p>Cuando elegí estudiar Ciencias de la Comunicación en la UNAM, no tenía del todo claro a qué me dedicaría. En un principio me había inclinado por las ciencias políticas, tenía interés en incidir en algo, en reducir brechas; aunque verme en un partido político no era algo que me entusiasmara, por lo que quería algo más flexible, es ahí donde entró la comunicación. Publicidad si quería el lado creativo, comunicación política si quería la causa social, y como desde la prepa el periódico era parte de mi día a día, tener mi propio espacio de opinión algún día también se veía muy atractivo. Lo que no anticipé es que esa amplitud también era su trampa.</p>
-
-    <p>La ambigüedad de la comunicación sólo se hizo más evidente durante la licenciatura, en especial al abordar si es ciencia, disciplina o de qué se trata. El ámbito laboral ya se veía sinuoso, pero dentro de todo, parecía tener lógica. Grave error.</p>
-
-    <p>Y es que cuántas veces no escuchamos en las empresas: es un problema de comunicación, falta comunicación, se necesita comunicación. Todo parece ser comunicación, pero ¿y el de comunicación?</p>
-
-    <p>El de comunicación contribuye al lanzamiento de un producto o una inversión, pero no es quien lo define ni quien lleva la estrategia comercial. Apoya al marketing en el posicionamiento y los eventos, pero no es marketing. Trabaja para atraer y retener talento, pero no es recursos humanos. Apoya a ventas en la promoción de los productos, pero no es ventas. Y así podría continuar la lista. Entonces, ¿todo es comunicación, pero no se necesita al de comunicación?</p>
-
-    <p>Esa incertidumbre no sólo agobia al de comunicación, es algo que en muchas ocasiones viene de los mismos líderes y colegas que no tienen claridad de su función. Y así se vive, cercano a marketing, a recursos humanos, a ventas, sin depender de ellos, colaborando con ellos, pero en ambigüedad.</p>
-
-    <p>A la ya de por sí incierta situación se suman los malos comunicadores, los cuales aprovechan esos vacíos para presentarse como expertos, prometer resultados y vender acciones, pero acaban vendiendo humo. Cuando son descubiertos ya suele ser demasiado tarde, la posición ya está dañada, y es necesario restablecer la confianza.</p>
-
-    <p>Y es que el buen comunicador no es el que te entrega un comunicado de prensa, el que organiza un evento, me atrevería a decir que incluso tampoco es el que te apoya durante la gestión de una crisis. El buen comunicador es aquel que es capaz de llevar a cabo análisis de la situación y sintetizarlo a través del lenguaje para conciliar voluntades.</p>
-
-    <p>Es esa conciliación la que permite que algo de interés para una empresa lo sea también para la prensa, pero posicionando los mensajes. Es lograr que las diversas áreas entiendan que trabajan por un mismo objetivo y cada uno de ellos es necesario. Es el que es capaz de concatenar la información, darle sentido, hacer que las flechas dispersas se conviertan en un haz indestructible.</p>
-
-    <p>Porque el de comunicación es el que a través del lenguaje suma voluntades hacia un objetivo. No siempre para inspirar, a veces para amortiguar el golpe, para informar con precisión. Pero su arte es siempre cómo emplear la comunicación para que las voluntades se muevan. Es la razón por la que seguimos creyendo en la política, enamorándonos de Hollywood y comprando con la publicidad.</p>
-
-    <p>Su parte es muy intangible, y por lo mismo difícil de conseguir bien. Pero cuando funciona, se nota. Y esa es la diferencia entre un profesional que aparece y uno que deja huella.</p>
-  </article>
-
-  <aside class="article-sidebar">
-    <div class="sidebar-block">
-      <p class="sidebar-label">Autor</p>
-      <p class="sidebar-author-name">Jorge<br><em>Delarbre</em></p>
-      <p class="sidebar-author-role">Fundador de TealKin. 14+ años en comunicación corporativa en LATAM.</p>
-    </div>
-    <div class="sidebar-block">
-      <p class="sidebar-label">Temas</p>
-      <div class="sidebar-tags">
-        <span class="sidebar-tag">Comunicación corporativa</span>
-        <span class="sidebar-tag">Reputación</span>
-        <span class="sidebar-tag">Estrategia</span>
-        <span class="sidebar-tag">LATAM</span>
-      </div>
-    </div>
-    <a href="/es/dzon" class="sidebar-back">← Volver a Dzon</a>
-  </aside>
-</div>
-
-<!-- ── ARTICLE FOOTER ── -->
-<section class="article-footer">
-  <p class="af-label">Dzon</p>
-  <p class="af-title">Más análisis <em>próximamente.</em></p>
-  <a href="/es/dzon" class="af-back">← Volver a Dzon</a>
-</section>
-
+</header>
+<article class="article">
+  <p>Cuando elegí estudiar Ciencias de la Comunicación en la UNAM, no tenía del todo claro a qué me dedicaría. En un principio me había inclinado por las ciencias políticas, tenía interés en incidir en algo, en reducir brechas; aunque verme en un partido político no era algo que me entusiasmara, por lo que quería algo más flexible, es ahí donde entró la comunicación. Publicidad si quería el lado creativo, comunicación política si quería la causa social, y como desde la prepa el periódico era parte de mi día a día, tener mi propio espacio de opinión algún día también se veía muy atractivo. Lo que no anticipé es que esa amplitud también era su trampa.</p>
+  <p>La ambigüedad de la comunicación sólo se hizo más evidente durante la licenciatura, en especial al abordar si es ciencia, disciplina o de qué se trata. El ámbito laboral ya se veía sinuoso, pero dentro de todo, parecía tener lógica. Grave error.</p>
+  <p>Y es que cuántas veces no escuchamos en las empresas: es un problema de comunicación, falta comunicación, se necesita comunicación. Todo parece ser comunicación, pero ¿y el de comunicación?</p>
+  <p>El de comunicación contribuye al lanzamiento de un producto o una inversión, pero no es quien lo define ni quien lleva la estrategia comercial. Apoya al marketing en el posicionamiento y los eventos, pero no es marketing. Trabaja para atraer y retener talento, pero no es recursos humanos. Apoya a ventas en la promoción de los productos, pero no es ventas. Y así podría continuar la lista. Entonces, ¿todo es comunicación, pero no se necesita al de comunicación?</p>
+  <p>Esa incertidumbre no sólo agobia al de comunicación, es algo que en muchas ocasiones viene de los mismos líderes y colegas que no tienen claridad de su función. Y así se vive, cercano a marketing, a recursos humanos, a ventas, sin depender de ellos, colaborando con ellos, pero en ambigüedad.</p>
+  <p>A la ya de por sí incierta situación se suman los malos comunicadores, los cuales aprovechan esos vacíos para presentarse como expertos, prometer resultados y vender acciones, pero acaban vendiendo humo. Cuando son descubiertos ya suele ser demasiado tarde, la posición ya está dañada, y es necesario restablecer la confianza.</p>
+  <p>Y es que el buen comunicador no es el que te entrega un comunicado de prensa, el que organiza un evento, me atrevería a decir que incluso tampoco es el que te apoya durante la gestión de una crisis. El buen comunicador es aquel que es capaz de llevar a cabo análisis de la situación y sintetizarlo a través del lenguaje para conciliar voluntades.</p>
+  <p>Es esa conciliación la que permite que algo de interés para una empresa lo sea también para la prensa, pero posicionando los mensajes. Es lograr que las diversas áreas entiendan que trabajan por un mismo objetivo y cada uno de ellos es necesario. Es el que es capaz de concatenar la información, darle sentido, hacer que las flechas dispersas se conviertan en un haz indestructible.</p>
+  <p>Porque el de comunicación es el que a través del lenguaje suma voluntades hacia un objetivo. No siempre para inspirar, a veces para amortiguar el golpe, para informar con precisión. Pero su arte es siempre cómo emplear la comunicación para que las voluntades se muevan. Es la razón por la que seguimos creyendo en la política, enamorándonos de Hollywood y comprando con la publicidad.</p>
+  <p>Su parte es muy intangible, y por lo mismo difícil de conseguir bien. Pero cuando funciona, se nota. Y esa es la diferencia entre un profesional que aparece y uno que deja huella.</p>
+  <div class="callout"><div class="l">Análisis por</div><p><b>Jorge Delarbre</b> · TealKin. Más de 14 años en comunicación corporativa en LATAM.</p></div>
+</article>
+<div class="backrow"><a href="/es/dzon">← Volver a Dzon</a></div>
 <footer>
-  <a href="/es/" class="footer-logo">Teal<span>Kin</span></a>
-  <p class="footer-copy">© 2026 TealKin. Tulum, Riviera Maya.</p>
-  <p class="footer-tagline">Dzon — palabra maya para cenote · Kin — sol</p>
+  <div class="f-l"><a href="/es/lab">Lab</a><a href="/es/dzon">Dzon</a><a href="/es/cases">Casos</a><a href="/es/about">Nosotros</a></div>
+  <div class="f-r">TealKin · Proyecto personal<br>Tulum, Riviera Maya · LATAM<br><b>© 2026 · Jorge Delarbre</b></div>
 </footer>
-
 <script>
-const hamburger = document.getElementById('hamburger');
-const navMobile = document.getElementById('nav-mobile');
-hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('open');
-  navMobile.classList.toggle('open');
-});
-document.querySelectorAll('.nav-mobile a').forEach(link => {
-  link.addEventListener('click', () => {
-    hamburger.classList.remove('open');
-    navMobile.classList.remove('open');
-  });
-});
-window.addEventListener('scroll', () => {
-  document.getElementById('main-nav').style.background =
-    window.scrollY > 60 ? 'rgba(10,18,12,0.97)' : 'rgba(15,20,16,0.9)';
-});
+const bg=document.getElementById('burger'),mb=document.getElementById('mobile');
+bg.addEventListener('click',()=>{bg.classList.toggle('open');mb.classList.toggle('open')});
+mb.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{bg.classList.remove('open');mb.classList.remove('open')}));
+const c=document.getElementById('net'),x=c.getContext('2d');let W,H,DPR;
+function size(){DPR=Math.min(devicePixelRatio||1,2);const r=c.parentElement.getBoundingClientRect();W=c.width=r.width*DPR;H=c.height=r.height*DPR;c.style.width=r.width+'px';c.style.height=r.height+'px';}
+size();addEventListener('resize',size);
+const N=36,nodes=[];
+for(let i=0;i<N;i++)nodes.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.16*DPR,vy:(Math.random()-.5)*.16*DPR,r:(Math.random()*1.5+1)*DPR});
+const LINK=160*DPR;let waves=[];
+c.parentElement.addEventListener('pointerdown',e=>{const r=c.getBoundingClientRect();waves.push({x:(e.clientX-r.left)*DPR,y:(e.clientY-r.top)*DPR,r:0,a:1})});
+function tick(){
+ x.clearRect(0,0,W,H);
+ for(const n of nodes){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1;}
+ for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){const a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<LINK){x.strokeStyle='rgba(45,191,173,'+(0.12*(1-d/LINK))+')';x.lineWidth=DPR;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();}}
+ for(const n of nodes){x.fillStyle='rgba(45,191,173,.8)';x.beginPath();x.arc(n.x,n.y,n.r,0,7);x.fill();}
+ waves=waves.filter(w=>w.a>0);for(const w of waves){w.r+=6*DPR;w.a-=.012;x.strokeStyle='rgba(232,132,58,'+w.a+')';x.lineWidth=1.5*DPR;x.beginPath();x.arc(w.x,w.y,w.r,0,7);x.stroke();}
+ requestAnimationFrame(tick);
+}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)tick();else{for(const n of nodes){x.fillStyle='rgba(45,191,173,.8)';x.beginPath();x.arc(n.x,n.y,n.r,0,7);x.fill();}}
 </script>
-
 </body>
 </html>

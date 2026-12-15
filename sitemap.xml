@@ -57,6 +57,24 @@
   </url>
 
   <url>
+    <loc>https://tealkin.com/dzon-03-narcissus-and-the-chatbot</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tealkin.com/dzon-03-narcissus-and-the-chatbot"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tealkin.com/es/dzon-03-narciso-frente-al-chatbot"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://tealkin.com/es/dzon-03-narciso-frente-al-chatbot</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tealkin.com/es/dzon-03-narciso-frente-al-chatbot"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tealkin.com/dzon-03-narcissus-and-the-chatbot"/>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://tealkin.com/dzon-02-nine-minutes</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://tealkin.com/dzon-02-nine-minutes"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://tealkin.com/es/dzon-02-nueve-minutos"/>
