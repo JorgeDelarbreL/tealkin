@@ -11,144 +11,99 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Areas — TealKin</title>
-<meta name="description" content="TealKin's four practice areas: Pek'Kin corporate communications, A'Kin brand communications, Ha' internal communications, and Sak Ha' crisis and risk management.">
+<meta name="description" content="The four dimensions of reputation: Pek'Kin corporate, A'Kin brand, Ha' internal, and Sak Ha' crisis and risk communications.">
 <link rel="canonical" href="https://tealkin.com/areas">
 <link rel="alternate" hreflang="en" href="https://tealkin.com/areas">
 <link rel="alternate" hreflang="es" href="https://tealkin.com/es/areas">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --teal: #1a9b8c; --teal-light: #2dbfad; --teal-deep: #0d6b60;
-    --ink: #0f1410; --ink-soft: #0a1210; --mist: #8a9e98; --white: #fdfcfa;
-    --font-display: 'Cormorant Garamond', Georgia, serif;
-    --font-body: 'DM Sans', system-ui, sans-serif;
-  }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: var(--font-body); background: var(--ink); color: var(--white); overflow-x: hidden; }
-
-  /* ── NAV ── */
-  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; padding: 1.5rem 4rem; display: flex; align-items: center; justify-content: space-between; background: rgba(15,20,16,0.9); backdrop-filter: blur(12px); border-bottom: 0.5px solid rgba(255,255,255,0.06); transition: background 0.4s; }
-  .nav-logo { font-family: var(--font-display); font-size: 22px; font-weight: 300; letter-spacing: 0.12em; color: var(--white); text-decoration: none; flex-shrink: 0; }
-  .nav-logo span { color: var(--teal-light); }
-  .nav-links { display: flex; gap: 2rem; list-style: none; align-items: center; }
-  .nav-links a { font-size: 12px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); text-decoration: none; transition: color 0.3s; }
-  .nav-links a:hover, .nav-links a.active { color: var(--white); }
-  .nav-right { display: flex; align-items: center; gap: 1.5rem; }
-  .lang-toggle { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); text-decoration: none; border: 0.5px solid rgba(255,255,255,0.15); padding: 4px 10px; border-radius: 2px; transition: all 0.3s; }
-  .lang-toggle:hover { color: var(--white); border-color: rgba(255,255,255,0.3); }
-  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; background: none; border: none; }
-  .nav-hamburger span { display: block; width: 22px; height: 1px; background: var(--mist); transition: all 0.3s; }
-  .nav-hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(4px, 4px); }
-  .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-  .nav-hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(4px, -4px); }
-  .nav-mobile { display: none; position: fixed; top: 64px; left: 0; right: 0; z-index: 190; background: rgba(10,18,12,0.98); backdrop-filter: blur(16px); padding: 2rem; flex-direction: column; gap: 0; border-bottom: 0.5px solid rgba(255,255,255,0.06); }
-  .nav-mobile.open { display: flex; }
-  .nav-mobile a { display: block; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); text-decoration: none; padding: 1rem 0; border-bottom: 0.5px solid rgba(255,255,255,0.05); transition: color 0.3s; }
-  .nav-mobile a:hover { color: var(--white); }
-
-  /* ── PAGE HERO ── */
-  .page-hero { padding: 10rem 4rem 5rem; border-bottom: 0.5px solid rgba(255,255,255,0.06); position: relative; overflow: hidden; background: #000; min-height: 420px; display: flex; flex-direction: column; justify-content: flex-end; }
-  .page-hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4; filter: brightness(0.7) saturate(0.8); z-index: 0; }
-  .page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,18,12,0.1) 0%, rgba(10,18,12,0.45) 100%); z-index: 1; }
-  .page-hero-content { position: relative; z-index: 2; }
-  .page-eyebrow { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 12px; }
-  .page-eyebrow::before { content: ''; width: 24px; height: 0.5px; background: var(--teal-light); }
-  .page-title { font-family: var(--font-display); font-size: clamp(48px, 7vw, 88px); font-weight: 300; line-height: 1.0; color: var(--white); margin-bottom: 1rem; }
-  .page-title em { font-style: italic; color: var(--teal-light); }
-  .page-desc { font-size: 15px; font-weight: 300; color: var(--mist); line-height: 1.8; max-width: 580px; }
-
-  /* ── AREAS GRID ── */
-  .areas-section { padding: 6rem 4rem; }
-  .areas-intro { max-width: 640px; margin-bottom: 5rem; }
-  .areas-intro-label { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 1rem; display: flex; align-items: center; gap: 12px; }
-  .areas-intro-label::before { content: ''; width: 24px; height: 0.5px; background: var(--teal-light); }
-  .areas-intro-text { font-size: 15px; font-weight: 300; color: rgba(255,255,255,0.6); line-height: 1.9; }
-
-  .areas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: rgba(255,255,255,0.04); }
-  .area-card { background: var(--ink); padding: 3.5rem; position: relative; transition: background 0.3s; }
-  .area-card:hover { background: rgba(26,155,140,0.04); }
-  .area-number { font-family: var(--font-display); font-size: 80px; font-weight: 300; line-height: 1; color: rgba(255,255,255,0.04); position: absolute; top: 2rem; right: 2.5rem; letter-spacing: -0.02em; }
-  .area-maya { font-family: var(--font-display); font-size: clamp(36px, 4vw, 52px); font-weight: 300; color: var(--white); line-height: 1.05; margin-bottom: 4px; }
-  .area-maya em { font-style: italic; color: var(--teal-light); }
-  .area-category { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mist); margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 0.5px solid rgba(255,255,255,0.08); }
-  .area-body { font-size: 14px; font-weight: 300; color: rgba(255,255,255,0.6); line-height: 1.85; margin-bottom: 1.75rem; }
-  .area-services { display: flex; flex-direction: column; gap: 8px; }
-  .area-service { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.35); display: flex; align-items: center; gap: 10px; background: none; border: none; padding: 4px 0; font-family: inherit; text-align: left; cursor: pointer; width: 100%; transition: color 0.25s; }
-  .area-service::before { content: ''; width: 16px; height: 0.5px; background: var(--teal); flex-shrink: 0; transition: width 0.25s ease; }
-  .area-service:hover, .area-service:focus-visible { color: var(--white); outline: none; }
-  .area-service:hover::before, .area-service:focus-visible::before { width: 26px; }
-
-  /* ── COLOR ACCENTS PER AREA ── */
-  .area-card.pekkin .area-maya em { color: var(--teal-light); }
-  .area-card.akin .area-maya em { color: #6ab0de; }
-  .area-card.ha .area-maya em { color: #72c472; }
-  .area-card.sakha .area-maya em { color: #d97070; }
-  .area-card.akin .area-service::before { background: #6ab0de; }
-  .area-card.ha .area-service::before { background: #72c472; }
-  .area-card.sakha .area-service::before { background: #d97070; }
-
-  /* ── SERVICE DETAIL MODAL ── */
-  .service-modal-overlay { position: fixed; inset: 0; z-index: 500; background: rgba(5,10,8,0.75); backdrop-filter: blur(6px); display: flex; align-items: center; justify-content: center; padding: 2rem; opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0.3s; }
-  .service-modal-overlay.open { opacity: 1; visibility: visible; }
-  .service-modal { background: #10201b; border: 0.5px solid rgba(255,255,255,0.1); max-width: 540px; width: 100%; padding: 3rem; position: relative; max-height: 85vh; overflow-y: auto; transform: translateY(16px) scale(0.98); transition: transform 0.35s ease; }
-  .service-modal:focus { outline: none; }
-  .service-modal-overlay.open .service-modal { transform: translateY(0) scale(1); }
-  .service-modal-close { position: absolute; top: 1.5rem; right: 1.5rem; background: none; border: none; color: var(--mist); font-size: 22px; line-height: 1; cursor: pointer; padding: 6px; transition: color 0.2s; }
-  .service-modal-close:hover, .service-modal-close:focus-visible { color: var(--white); outline: none; }
-  .service-modal-icon { width: 56px; height: 56px; border: 0.5px solid rgba(255,255,255,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 1.75rem; color: var(--teal-light); }
-  .service-modal-icon.akin { color: #6ab0de; }
-  .service-modal-icon.ha { color: #72c472; }
-  .service-modal-icon.sakha { color: #d97070; }
-  .service-modal-eyebrow { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mist); margin-bottom: 0.75rem; }
-  .service-modal-title { font-family: var(--font-display); font-size: clamp(28px,4vw,38px); font-weight: 300; color: var(--white); margin-bottom: 1.25rem; line-height: 1.15; }
-  .service-modal-summary { font-size: 14px; font-weight: 300; color: rgba(255,255,255,0.65); line-height: 1.85; margin-bottom: 2rem; }
-  .service-modal-includes-label { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mist); margin-bottom: 0.9rem; }
-  .service-modal-include { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.6); display: flex; align-items: flex-start; gap: 10px; line-height: 1.6; margin-bottom: 8px; }
-  .service-modal-include::before { content: ''; width: 14px; height: 0.5px; background: var(--teal-light); flex-shrink: 0; margin-top: 9px; }
-  body.modal-open { overflow: hidden; }
-  @media (max-width: 600px) {
-    .service-modal { padding: 2.5rem 1.5rem; max-height: 90vh; }
-  }
-
-  /* ── FOOTER ── */
-  footer { background: var(--ink); padding: 2.5rem 4rem; display: flex; align-items: center; justify-content: space-between; border-top: 0.5px solid rgba(255,255,255,0.06); }
-  .footer-logo { font-family: var(--font-display); font-size: 18px; font-weight: 300; letter-spacing: 0.1em; color: var(--white); text-decoration: none; }
-  .footer-logo span { color: var(--teal-light); }
-  .footer-copy { font-size: 12px; color: var(--mist); }
-  .footer-tagline { font-size: 11px; color: var(--mist); font-family: var(--font-display); font-style: italic; }
-
-  /* ── RESPONSIVE ── */
-  @media (max-width: 900px) {
-    nav { padding: 1.25rem 1.5rem; }
-    .nav-links { display: none; }
-    .nav-hamburger { display: flex; }
-    .page-hero { padding: 7rem 2rem 3rem; min-height: 320px; }
-    .areas-section { padding: 4rem 1.5rem; }
-    .areas-intro { margin-bottom: 3rem; }
-    .areas-grid { grid-template-columns: 1fr; }
-    .area-card { padding: 2.5rem 2rem; }
-    footer { padding: 2rem; flex-direction: column; gap: 1rem; text-align: center; }
-    .footer-tagline { display: none; }
-  }
-</style>
+<link rel="alternate" hreflang="x-default" href="https://tealkin.com/areas">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="TealKin">
 <meta property="og:title" content="Areas — TealKin">
-<meta property="og:description" content="TealKin's four practice areas: Pek'Kin corporate communications, A'Kin brand communications, Ha' internal communications, and Sak Ha' crisis and risk management.">
+<meta property="og:description" content="The four dimensions of reputation, with Maya roots.">
 <meta property="og:url" content="https://tealkin.com/areas">
 <meta property="og:image" content="https://tealkin.com/img/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="es_MX">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Areas — TealKin">
-<meta name="twitter:description" content="TealKin's four practice areas: Pek'Kin corporate communications, A'Kin brand communications, Ha' internal communications, and Sak Ha' crisis and risk management.">
-<meta name="twitter:image" content="https://tealkin.com/img/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#2dbfad; --teal-d:#1a9b8c; --orange:#e8843a;
+  --ink:#0a0f0e; --ink-2:#0d1311; --white:#f3efe6; --mist:#aab2ac; --ink-soft:#6a665d;
+  --line-d:rgba(255,255,255,.14);
+  --fg:'Space Grotesk',system-ui,sans-serif; --fb:'Inter',system-ui,sans-serif; --fm:'Space Mono',monospace;
+  --c-pekkin:#2dbfad; --c-akin:#6ab0de; --c-ha:#5bbf7a; --c-sakha:#e8843a;
+}
+*{margin:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--ink);color:var(--white);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
+a{color:inherit}
+.k{font-family:var(--fm);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 40px;background:rgba(10,15,14,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-d)}
+.logo{font-family:var(--fg);font-size:21px;font-weight:700;letter-spacing:-.01em;text-decoration:none}.logo b{color:var(--teal)}
+.nav-l{display:flex;gap:26px;list-style:none}
+.nav-l a{font-family:var(--fm);font-size:12px;letter-spacing:.04em;text-transform:uppercase;opacity:.6;text-decoration:none}.nav-l a:hover,.nav-l a.active{opacity:1}
+.nav-r{display:flex;align-items:center;gap:16px}
+.lang{font-family:var(--fm);font-size:12px;border:1px solid rgba(255,255,255,.22);padding:5px 11px;border-radius:3px;text-decoration:none}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.burger span{width:22px;height:1.5px;background:var(--mist);display:block;transition:.3s}
+.burger.open span:nth-child(1){transform:rotate(45deg) translate(4px,4px)}.burger.open span:nth-child(2){opacity:0}.burger.open span:nth-child(3){transform:rotate(-45deg) translate(4px,-4px)}
+.mobile{display:none;position:fixed;top:57px;left:0;right:0;z-index:40;background:rgba(10,15,14,.98);backdrop-filter:blur(14px);padding:1.5rem 2rem;flex-direction:column;border-bottom:1px solid var(--line-d)}
+.mobile.open{display:flex}
+.mobile a{font-family:var(--fm);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mist);text-decoration:none;padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.hero{position:relative;min-height:50vh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border-bottom:1px solid var(--line-d);background:#060b0a}
+.hero-photo{position:absolute;inset:0;z-index:0;background:url(/assets/areas-poster.jpg) center/cover;opacity:.4}
+.hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,rgba(26,155,140,.16),transparent 55%)}
+#net{position:absolute;inset:0;z-index:1}
+.hero::after{content:'';position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(6,11,10,.5),rgba(6,11,10,.4) 45%,rgba(6,11,10,.92))}
+.hero-in{position:relative;z-index:3;max-width:1180px;margin:0 auto;width:100%;padding:60px 40px 46px}
+.hero-k{color:var(--teal);margin-bottom:18px;display:flex;align-items:center;gap:12px}.hero-k::before{content:'';width:34px;height:2px;background:var(--orange)}
+h1{font-family:var(--fg);font-weight:600;font-size:clamp(40px,5.4vw,72px);line-height:1.0;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--teal)}
+.hero-desc{margin-top:20px;font-size:16px;line-height:1.7;max-width:60ch;color:#d6dcd6}
+.areas-sec{max-width:1180px;margin:0 auto;padding:64px 40px 80px}
+.areas-intro{max-width:70ch;margin-bottom:48px}
+.areas-intro .k{color:var(--teal);margin-bottom:14px}
+.areas-intro p{font-size:16px;color:var(--mist);line-height:1.8}
+.areas-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.area{background:var(--ink-2);border:1px solid var(--line-d);border-radius:12px;padding:34px;position:relative;overflow:hidden}
+.area .num{position:absolute;top:22px;right:26px;font-family:var(--fg);font-weight:700;font-size:70px;line-height:1;color:rgba(255,255,255,.04)}
+.area .maya{font-family:var(--fg);font-weight:600;font-size:clamp(30px,3.4vw,42px);letter-spacing:-.02em;line-height:1}
+.area .cat{font-family:var(--fm);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mist);margin:10px 0 18px;padding-bottom:16px;border-bottom:1px solid var(--line-d)}
+.area .body{font-size:14px;color:var(--mist);line-height:1.8;margin-bottom:20px}
+.svcs{display:flex;flex-direction:column;gap:4px}
+.svc{font-family:var(--fm);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:rgba(255,255,255,.45);background:none;border:none;padding:6px 0;text-align:left;cursor:pointer;display:flex;align-items:center;gap:10px;transition:color .2s}
+.svc::before{content:'';width:16px;height:1px;background:var(--ac);flex:none;transition:width .2s}
+.svc:hover{color:var(--white)}.svc:hover::before{width:26px}
+.area.pekkin{--ac:var(--c-pekkin)}.area.akin{--ac:var(--c-akin)}.area.ha{--ac:var(--c-ha)}.area.sakha{--ac:var(--c-sakha)}
+.area .maya em{font-style:normal;color:var(--ac)}
+/* modal */
+.mo{position:fixed;inset:0;z-index:500;background:rgba(5,10,8,.75);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:2rem;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.mo.open{opacity:1;visibility:visible}
+.mc{background:#0d1512;border:1px solid var(--line-d);border-radius:12px;max-width:540px;width:100%;padding:40px;position:relative;max-height:85vh;overflow-y:auto;transform:translateY(16px) scale(.98);transition:transform .35s}
+.mo.open .mc{transform:none}
+.mc-x{position:absolute;top:18px;right:18px;background:none;border:none;color:var(--mist);font-size:24px;line-height:1;cursor:pointer;padding:6px}
+.mc-x:hover{color:var(--white)}
+.mc-ic{width:54px;height:54px;border:1px solid var(--line-d);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--mc-ac,var(--teal))}
+.mc-eye{font-family:var(--fm);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mist);margin-bottom:8px}
+.mc-title{font-family:var(--fg);font-weight:600;font-size:clamp(24px,3.4vw,32px);letter-spacing:-.01em;margin-bottom:14px}
+.mc-sum{font-size:14.5px;color:#d6dcd6;line-height:1.8;margin-bottom:24px}
+.mc-lbl{font-family:var(--fm);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.mc-inc{font-size:13.5px;color:var(--mist);display:flex;gap:10px;line-height:1.6;margin-bottom:9px}
+.mc-inc::before{content:'';width:14px;height:1px;background:var(--teal);flex:none;margin-top:9px}
+body.modal-open{overflow:hidden}
+footer{border-top:1px solid var(--line-d);padding:38px 40px;display:flex;justify-content:space-between;align-items:flex-start;gap:28px;flex-wrap:wrap;max-width:1180px;margin:0 auto}
+.f-l a{display:block;font-family:var(--fm);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mist);text-decoration:none;margin-bottom:8px}
+.f-r{text-align:right;color:#6a726c;font-size:12px;font-family:var(--fm);line-height:1.9}.f-r b{color:var(--mist);font-weight:400}
+@media(max-width:900px){
+  nav{padding:14px 20px}.nav-l{display:none}.burger{display:flex}
+  .hero-in{padding:48px 20px 36px}
+  .areas-sec{padding:44px 20px 60px}.areas-grid{grid-template-columns:1fr}.area{padding:28px 22px}
+  .mc{padding:30px 22px}
+  footer{padding:30px 20px}
+}
+</style>
 </head>
 <body>
-
 <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
   <symbol id="icon-reputation-strategy" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></symbol>
   <symbol id="icon-media-relations" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="11" rx="1"/><path d="M8 16v4l4-4"/><path d="M7 9h10M7 12.5h6"/></symbol>
@@ -172,295 +127,180 @@
   <symbol id="icon-post-crisis-recovery" viewBox="0 0 24 24"><path d="M3 8l4 5 3-2 5 2.5 5-6.5"/><path d="M16 6.5h4v4"/></symbol>
 </svg>
 
-<!-- ── NAV ── -->
-<nav id="main-nav">
-  <a href="/" class="nav-logo">Teal<span>Kin</span></a>
-  <ul class="nav-links">
-    <li><a href="dzon">Dzon</a></li>
-    <li><a href="lab">Lab</a></li>
-    <li><a href="areas" class="active">Areas</a></li>
-    <li><a href="cases">Cases</a></li>
-    <li><a href="about">About</a></li>
+<nav>
+  <a href="/" class="logo">Teal<b>Kin</b></a>
+  <ul class="nav-l">
+    <li><a href="/lab">Lab</a></li>
+    <li><a href="/dzon">Dzon</a></li>
+    <li><a href="/cases">Cases</a></li>
+    <li><a href="/areas" class="active">Areas</a></li>
+    <li><a href="/about">About</a></li>
   </ul>
-  <div class="nav-right">
-    <a href="/es/areas" class="lang-toggle" onclick="localStorage.setItem('tk-lang','es')">ES</a>
-    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+  <div class="nav-r">
+    <a href="/es/areas" class="lang">ES</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
-
-<div class="nav-mobile" id="nav-mobile">
-  <a href="dzon">Dzon</a>
-  <a href="lab">Lab</a>
-  <a href="areas">Areas</a>
-  <a href="cases">Cases</a>
-  <a href="about">About</a>
-  <a href="/es/areas" style="color:var(--teal-light)" onclick="localStorage.setItem('tk-lang','es')">ES →</a>
+<div class="mobile" id="mobile">
+  <a href="/lab">Lab</a><a href="/dzon">Dzon</a><a href="/cases">Cases</a><a href="/areas">Areas</a><a href="/about">About</a><a href="/es/areas" style="color:var(--teal)">ES →</a>
 </div>
 
-<!-- ── PAGE HERO ── -->
-<section class="page-hero">
-  <video autoplay muted loop playsinline class="page-hero-video">
-    <source src="img/areas-bg.mp4" type="video/mp4">
-  </video>
-  <div class="page-hero-overlay"></div>
-  <div class="page-hero-content">
-    <p class="page-eyebrow">Practice Areas</p>
-    <h1 class="page-title">Four <em>verticals.</em><br>One methodology.</h1>
-    <p class="page-desc">Named after Maya concepts for water, sun, and the earth — the four areas through which TealKin approaches strategic communications.</p>
+<header class="hero">
+  <div class="hero-photo"></div>
+  <canvas id="net"></canvas>
+  <div class="hero-in">
+    <div class="hero-k k">The four areas</div>
+    <h1>Where reputation <em>lives.</em></h1>
+    <p class="hero-desc">Named after Maya concepts for water and the sun, the four dimensions through which TealKin looks at strategic communications and reputation.</p>
   </div>
-</section>
+</header>
 
-<!-- ── AREAS ── -->
-<section class="areas-section">
+<section class="areas-sec">
   <div class="areas-intro">
-    <p class="areas-intro-label">The framework</p>
-    <p class="areas-intro-text">Every communications challenge sits within a specific domain. Understanding which one — and which combination — determines how to act. These four verticals share a common analytical foundation: the belief that communication is a strategic variable, not a support function.</p>
+    <div class="k">The framework</div>
+    <p>Every communications challenge sits within a specific domain. Understanding which one, and which combination, determines how to act. These four areas share one conviction: that communication is a strategic variable, not a support function.</p>
   </div>
-
   <div class="areas-grid">
-
-    <div class="area-card pekkin">
-      <span class="area-number">01</span>
-      <h2 class="area-maya">Pek'<em>Kin</em></h2>
-      <p class="area-category">Corporate Communications</p>
-      <p class="area-body">How organizations position themselves in front of media, investors, regulators, and communities. Reputation management, corporate narrative, stakeholder relations, and the communications architecture that sustains an institution over time.</p>
-      <div class="area-services">
-        <button class="area-service" data-service="reputation-strategy">Reputation strategy</button>
-        <button class="area-service" data-service="media-relations">Media relations</button>
-        <button class="area-service" data-service="stakeholder-mapping">Stakeholder mapping</button>
-        <button class="area-service" data-service="esg-communications">ESG communications</button>
-        <button class="area-service" data-service="executive-positioning">Executive positioning</button>
+    <div class="area pekkin">
+      <span class="num">01</span>
+      <div class="maya">Pek'<em>Kin</em></div>
+      <div class="cat">Corporate Communications</div>
+      <div class="body">How organizations position themselves in front of media, investors, regulators and communities. Reputation management, corporate narrative, stakeholder relations and the communications architecture that sustains an institution over time.</div>
+      <div class="svcs">
+        <button class="svc" data-service="reputation-strategy">Reputation strategy</button>
+        <button class="svc" data-service="media-relations">Media relations</button>
+        <button class="svc" data-service="stakeholder-mapping">Stakeholder mapping</button>
+        <button class="svc" data-service="esg-communications">ESG communications</button>
+        <button class="svc" data-service="executive-positioning">Executive positioning</button>
       </div>
     </div>
-
-    <div class="area-card akin">
-      <span class="area-number">02</span>
-      <h2 class="area-maya">A'<em>Kin</em></h2>
-      <p class="area-category">Brand Communications</p>
-      <p class="area-body">The relationship between a brand and its audiences — built through narrative coherence, cultural relevance, and sustained visibility. Brand communications is not advertising: it is the strategic orchestration of meaning across all touchpoints.</p>
-      <div class="area-services">
-        <button class="area-service" data-service="brand-narrative">Brand narrative</button>
-        <button class="area-service" data-service="launch-communications">Launch communications</button>
-        <button class="area-service" data-service="influencer-strategy">Influencer strategy</button>
-        <button class="area-service" data-service="community-management">Community management</button>
-        <button class="area-service" data-service="cultural-positioning">Cultural positioning</button>
+    <div class="area akin">
+      <span class="num">02</span>
+      <div class="maya">A'<em>Kin</em></div>
+      <div class="cat">Brand Communications</div>
+      <div class="body">The relationship between a brand and its audiences, built through narrative coherence, cultural relevance and sustained visibility. Brand communications is not advertising: it is the strategic orchestration of meaning across every touchpoint.</div>
+      <div class="svcs">
+        <button class="svc" data-service="brand-narrative">Brand narrative</button>
+        <button class="svc" data-service="launch-communications">Launch communications</button>
+        <button class="svc" data-service="influencer-strategy">Influencer strategy</button>
+        <button class="svc" data-service="community-management">Community management</button>
+        <button class="svc" data-service="cultural-positioning">Cultural positioning</button>
       </div>
     </div>
-
-    <div class="area-card ha">
-      <span class="area-number">03</span>
-      <h2 class="area-maya">Ha'</h2>
-      <p class="area-category">Internal Communications</p>
-      <p class="area-body">The communications infrastructure that holds organizations together — alignment, culture, change management, and leadership messaging. Internal communications determines whether strategy stays on paper or lives in how people actually work.</p>
-      <div class="area-services">
-        <button class="area-service" data-service="change-management">Change management</button>
-        <button class="area-service" data-service="culture-communications">Culture communications</button>
-        <button class="area-service" data-service="leadership-messaging">Leadership messaging</button>
-        <button class="area-service" data-service="employee-engagement">Employee engagement</button>
-        <button class="area-service" data-service="organizational-narrative">Organizational narrative</button>
+    <div class="area ha">
+      <span class="num">03</span>
+      <div class="maya">Ha'</div>
+      <div class="cat">Internal Communications</div>
+      <div class="body">The communications infrastructure that holds organizations together: alignment, culture, change management and leadership messaging. Internal communications decides whether strategy stays on paper or lives in how people actually work.</div>
+      <div class="svcs">
+        <button class="svc" data-service="change-management">Change management</button>
+        <button class="svc" data-service="culture-communications">Culture communications</button>
+        <button class="svc" data-service="leadership-messaging">Leadership messaging</button>
+        <button class="svc" data-service="employee-engagement">Employee engagement</button>
+        <button class="svc" data-service="organizational-narrative">Organizational narrative</button>
       </div>
     </div>
-
-    <div class="area-card sakha">
-      <span class="area-number">04</span>
-      <h2 class="area-maya">Sak <em>Ha'</em></h2>
-      <p class="area-category">Crisis &amp; Risk Communications</p>
-      <p class="area-body">How organizations navigate disruption without losing credibility. Crisis communications is not damage control — it is the capacity to act with clarity, speed, and coherence when institutional trust is under pressure.</p>
-      <div class="area-services">
-        <button class="area-service" data-service="crisis-protocol-design">Crisis protocol design</button>
-        <button class="area-service" data-service="risk-monitoring">Risk monitoring</button>
-        <button class="area-service" data-service="spokesperson-training">Spokesperson training</button>
-        <button class="area-service" data-service="issue-management">Issue management</button>
-        <button class="area-service" data-service="post-crisis-recovery">Post-crisis recovery</button>
+    <div class="area sakha">
+      <span class="num">04</span>
+      <div class="maya">Sak <em>Ha'</em></div>
+      <div class="cat">Crisis &amp; Risk Communications</div>
+      <div class="body">How organizations navigate disruption without losing credibility. Crisis communications is not damage control: it is the capacity to act with clarity, speed and coherence when institutional trust is under pressure.</div>
+      <div class="svcs">
+        <button class="svc" data-service="crisis-protocol-design">Crisis protocol design</button>
+        <button class="svc" data-service="risk-monitoring">Risk monitoring</button>
+        <button class="svc" data-service="spokesperson-training">Spokesperson training</button>
+        <button class="svc" data-service="issue-management">Issue management</button>
+        <button class="svc" data-service="post-crisis-recovery">Post-crisis recovery</button>
       </div>
     </div>
-
   </div>
 </section>
 
-<!-- ── SERVICE DETAIL MODAL ── -->
-<div class="service-modal-overlay" id="serviceModalOverlay">
-  <div class="service-modal" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle" tabindex="-1">
-    <button class="service-modal-close" id="serviceModalClose" aria-label="Close">&times;</button>
-    <div class="service-modal-icon" id="serviceModalIcon"></div>
-    <p class="service-modal-eyebrow" id="serviceModalEyebrow"></p>
-    <h3 class="service-modal-title" id="serviceModalTitle"></h3>
-    <p class="service-modal-summary" id="serviceModalSummary"></p>
-    <div id="serviceModalIncludes"></div>
+<div class="mo" id="mo">
+  <div class="mc" role="dialog" aria-modal="true" aria-labelledby="mcTitle" tabindex="-1">
+    <button class="mc-x" id="mcX" aria-label="Close">&times;</button>
+    <div class="mc-ic" id="mcIc"></div>
+    <div class="mc-eye" id="mcEye"></div>
+    <h3 class="mc-title" id="mcTitle"></h3>
+    <p class="mc-sum" id="mcSum"></p>
+    <div id="mcInc"></div>
   </div>
 </div>
 
 <footer>
-  <a href="/" class="footer-logo">Teal<span>Kin</span></a>
-  <p class="footer-copy">© 2026 TealKin. Tulum, Riviera Maya.</p>
-  <p class="footer-tagline">Dzon — the Maya word for cenote · Kin — sun</p>
+  <div class="f-l"><a href="/lab">Lab</a><a href="/dzon">Dzon</a><a href="/cases">Cases</a><a href="/about">About</a></div>
+  <div class="f-r">TealKin · Personal project<br>Tulum, Riviera Maya · LATAM<br><b>© 2026 · Jorge Delarbre</b></div>
 </footer>
 
 <script>
-const hamburger = document.getElementById('hamburger');
-const navMobile = document.getElementById('nav-mobile');
-hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('open');
-  navMobile.classList.toggle('open');
-});
-document.querySelectorAll('.nav-mobile a').forEach(link => {
-  link.addEventListener('click', () => {
-    hamburger.classList.remove('open');
-    navMobile.classList.remove('open');
-  });
-});
-window.addEventListener('scroll', () => {
-  document.getElementById('main-nav').style.background =
-    window.scrollY > 60 ? 'rgba(10,18,12,0.97)' : 'rgba(15,20,16,0.9)';
-});
+const bg=document.getElementById('burger'),mb=document.getElementById('mobile');
+bg.addEventListener('click',()=>{bg.classList.toggle('open');mb.classList.toggle('open')});
+mb.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{bg.classList.remove('open');mb.classList.remove('open')}));
 
 const SERVICE_DETAILS = {
-  'reputation-strategy': {
-    icon: 'reputation-strategy',
-    summary: "How an organization is perceived by the people who decide its future — investors, regulators, partners, talent — rarely happens by accident. We build the narrative architecture and proof points that shape that perception deliberately, and track how it shifts over time.",
-    includes: ['Reputation audits and perception mapping', 'Narrative architecture and key messages', 'Thought leadership programs', 'Reputation tracking and benchmarking']
-  },
-  'media-relations': {
-    icon: 'media-relations',
-    summary: "Sustained, strategic relationships with the journalists, editors, and outlets that matter to your sector — built before you need them, not when a story breaks. From proactive placement to long-form features that build authority over time.",
-    includes: ['Press strategy and editorial calendars', 'Journalist relationship management', 'Op-eds and bylined content', 'Press materials and briefing documents']
-  },
-  'stakeholder-mapping': {
-    icon: 'stakeholder-mapping',
-    summary: "Every organization operates inside a web of people and institutions whose perception shapes its room to maneuver. We map that web — influence, alignment, risk — and design a distinct engagement plan for each group.",
-    includes: ['Influence and interest mapping', 'Engagement plans by audience', 'Investor and regulator communications', 'Coalition and alliance building']
-  },
-  'esg-communications': {
-    icon: 'esg-communications',
-    summary: "Environmental, social, and governance commitments only build trust when they're communicated with the same rigor as financial results — substantiated, consistent, and resistant to scrutiny. We help translate ESG strategy into credible public narrative.",
-    includes: ['ESG narrative and reporting support', 'Sustainability campaign strategy', 'Greenwashing risk review', 'Stakeholder-specific ESG messaging']
-  },
-  'executive-positioning': {
-    icon: 'executive-positioning',
-    summary: "A CEO or founder is often an organization's most visible asset — and its most exposed. We build the public profile, voice, and platform that make a leader a credible spokesperson for the company's story.",
-    includes: ['Executive visibility strategy', 'Speaking and media training', 'Thought leadership and ghostwriting', 'Personal brand audits']
-  },
-  'brand-narrative': {
-    icon: 'brand-narrative',
-    summary: "The story a brand tells about itself — and the one its audiences actually believe — aren't always the same. We build narrative frameworks that close that gap and give every campaign a coherent throughline.",
-    includes: ['Brand story and messaging frameworks', 'Tone of voice guidelines', 'Narrative audits', 'Cross-channel message architecture']
-  },
-  'launch-communications': {
-    icon: 'launch-communications',
-    summary: "A launch is a single, unrepeatable moment to set the terms of how something new is understood. We plan the sequencing, channels, and spokespeople so that first impression does the work it needs to do.",
-    includes: ['Launch strategy and timelines', 'Press and influencer seeding', 'Embargo and exclusive management', 'Post-launch momentum planning']
-  },
-  'influencer-strategy': {
-    icon: 'influencer-strategy',
-    summary: "Influence today is distributed across creators, communities, and platforms — and a single misjudged partnership can undo months of brand work. We identify the right voices, set the terms, and manage the relationship end to end.",
-    includes: ['Creator identification and vetting', 'Campaign briefs and usage rights', 'Performance tracking', 'Crisis-proof partnership agreements']
-  },
-  'community-management': {
-    icon: 'community-management',
-    summary: "A brand's community is where reputation is tested daily, in public, in real time. We design the tone, response protocols, and moderation standards that keep that conversation aligned with the brand — even under pressure.",
-    includes: ['Social listening and response frameworks', 'Community guidelines and moderation', 'Tone of voice in practice', 'Escalation protocols']
-  },
-  'cultural-positioning': {
-    icon: 'cultural-positioning',
-    summary: "Brands that matter culturally don't just advertise into a moment — they understand it well enough to participate credibly. We help brands read cultural shifts and decide where, and whether, to show up.",
-    includes: ['Cultural and trend analysis', 'Relevance and risk assessment', 'Partnership and sponsorship strategy', 'Localization for LATAM markets']
-  },
-  'change-management': {
-    icon: 'change-management',
-    summary: "Most change initiatives fail not because the strategy is wrong, but because the people living it were never brought along. We design the communications that turn a change program from an announcement into something people understand and adopt.",
-    includes: ['Change communication roadmaps', 'Manager toolkits and cascades', 'Sentiment tracking through transitions', 'Mergers and restructuring communications']
-  },
-  'culture-communications': {
-    icon: 'culture-communications',
-    summary: "Culture isn't a slide in an onboarding deck — it's what people experience every day. We help translate stated values into the everyday language, rituals, and messages that make culture legible across an organization.",
-    includes: ['Values translation and messaging', 'Internal campaigns and rituals', 'Culture audits', 'Recognition and storytelling programs']
-  },
-  'leadership-messaging': {
-    icon: 'leadership-messaging',
-    summary: "What leaders say — and how often, and in what tone — shapes how an entire organization understands its direction. We help executives communicate with clarity and consistency, from town halls to one-line updates.",
-    includes: ['Town hall and all-hands content', 'Executive memo and email frameworks', 'Leadership voice coaching', 'Cascading message architecture']
-  },
-  'employee-engagement': {
-    icon: 'employee-engagement',
-    summary: "Engaged employees are an organization's most credible advocates — and its most honest critics. We build the listening mechanisms and communication moments that keep that relationship two-way and trustworthy.",
-    includes: ['Engagement surveys and listening tours', 'Internal campaign design', 'Recognition communications', 'Feedback loop design']
-  },
-  'organizational-narrative': {
-    icon: 'organizational-narrative',
-    summary: "Every organization has an internal story about where it's been and where it's going — whether or not anyone has written it down. We help articulate that narrative so strategy, culture, and communication all point the same direction.",
-    includes: ['Mission and vision articulation', 'Internal storytelling frameworks', 'Strategy cascade communications', 'Anniversary and milestone narratives']
-  },
-  'crisis-protocol-design': {
-    icon: 'crisis-protocol-design',
-    summary: "The first hour of a crisis is decided long before it happens — in the protocols, roles, and decision trees built in advance. We design the playbooks that let an organization act fast without acting carelessly.",
-    includes: ['Crisis playbooks and decision trees', 'Roles and escalation chains', 'Holding statements library', 'Simulation and tabletop exercises']
-  },
-  'risk-monitoring': {
-    icon: 'risk-monitoring',
-    summary: "Most reputational crises were visible as a signal long before they became a headline. We build the monitoring systems that surface emerging risks across media, social, and regulatory channels — early enough to act.",
-    includes: ['Media and social listening setup', 'Risk scoring and early-warning triggers', 'Regulatory and sector monitoring', 'Quarterly risk briefings']
-  },
-  'spokesperson-training': {
-    icon: 'spokesperson-training',
-    summary: "Under pressure, a spokesperson's preparation shows immediately — in their language, their composure, and what they choose not to say. We train the people who will face media, regulators, or the public when it matters most.",
-    includes: ['Media training and mock interviews', 'Message discipline coaching', 'On-camera and live-event prep', 'Crisis-specific scenario drills']
-  },
-  'issue-management': {
-    icon: 'issue-management',
-    summary: "An issue is a crisis that hasn't happened yet — and the window to manage it quietly is usually short. We track emerging issues and build the response strategy before they reach the media or social conversation.",
-    includes: ['Issue identification and tracking', 'Position papers and response strategy', 'Cross-functional issue task forces', 'Pre-emptive stakeholder briefings']
-  },
-  'post-crisis-recovery': {
-    icon: 'post-crisis-recovery',
-    summary: "What an organization does in the months after a crisis often determines whether it's remembered as a failure or a turning point. We design the recovery narrative and rebuild the trust that the crisis put at risk.",
-    includes: ['Recovery narrative and timeline', 'Trust rebuilding campaigns', 'Stakeholder re-engagement', 'Lessons-learned and protocol updates']
-  }
+  'reputation-strategy':{icon:'reputation-strategy',summary:"How an organization is perceived by the people who decide its future, investors, regulators, partners, talent, rarely happens by accident. We build the narrative architecture and proof points that shape that perception deliberately, and track how it shifts over time.",includes:['Reputation audits and perception mapping','Narrative architecture and key messages','Thought leadership programs','Reputation tracking and benchmarking']},
+  'media-relations':{icon:'media-relations',summary:"Sustained, strategic relationships with the journalists, editors and outlets that matter to your sector, built before you need them, not when a story breaks. From proactive placement to long-form features that build authority over time.",includes:['Press strategy and editorial calendars','Journalist relationship management','Op-eds and bylined content','Press materials and briefing documents']},
+  'stakeholder-mapping':{icon:'stakeholder-mapping',summary:"Every organization operates inside a web of people and institutions whose perception shapes its room to maneuver. We map that web, influence, alignment, risk, and design a distinct engagement plan for each group.",includes:['Influence and interest mapping','Engagement plans by audience','Investor and regulator communications','Coalition and alliance building']},
+  'esg-communications':{icon:'esg-communications',summary:"Environmental, social and governance commitments only build trust when they're communicated with the same rigor as financial results, substantiated, consistent and resistant to scrutiny. We help translate ESG strategy into credible public narrative.",includes:['ESG narrative and reporting support','Sustainability campaign strategy','Greenwashing risk review','Stakeholder-specific ESG messaging']},
+  'executive-positioning':{icon:'executive-positioning',summary:"A CEO or founder is often an organization's most visible asset, and its most exposed. We build the public profile, voice and platform that make a leader a credible spokesperson for the company's story.",includes:['Executive visibility strategy','Speaking and media training','Thought leadership and ghostwriting','Personal brand audits']},
+  'brand-narrative':{icon:'brand-narrative',summary:"The story a brand tells about itself and the one its audiences actually believe aren't always the same. We build narrative frameworks that close that gap and give every campaign a coherent throughline.",includes:['Brand story and messaging frameworks','Tone of voice guidelines','Narrative audits','Cross-channel message architecture']},
+  'launch-communications':{icon:'launch-communications',summary:"A launch is a single, unrepeatable moment to set the terms of how something new is understood. We plan the sequencing, channels and spokespeople so that first impression does the work it needs to do.",includes:['Launch strategy and timelines','Press and influencer seeding','Embargo and exclusive management','Post-launch momentum planning']},
+  'influencer-strategy':{icon:'influencer-strategy',summary:"Influence today is distributed across creators, communities and platforms, and a single misjudged partnership can undo months of brand work. We identify the right voices, set the terms and manage the relationship end to end.",includes:['Creator identification and vetting','Campaign briefs and usage rights','Performance tracking','Crisis-proof partnership agreements']},
+  'community-management':{icon:'community-management',summary:"A brand's community is where reputation is tested daily, in public, in real time. We design the tone, response protocols and moderation standards that keep that conversation aligned with the brand, even under pressure.",includes:['Social listening and response frameworks','Community guidelines and moderation','Tone of voice in practice','Escalation protocols']},
+  'cultural-positioning':{icon:'cultural-positioning',summary:"Brands that matter culturally don't just advertise into a moment, they understand it well enough to participate credibly. We help brands read cultural shifts and decide where, and whether, to show up.",includes:['Cultural and trend analysis','Relevance and risk assessment','Partnership and sponsorship strategy','Localization for LATAM markets']},
+  'change-management':{icon:'change-management',summary:"Most change initiatives fail not because the strategy is wrong, but because the people living it were never brought along. We design the communications that turn a change program from an announcement into something people understand and adopt.",includes:['Change communication roadmaps','Manager toolkits and cascades','Sentiment tracking through transitions','Mergers and restructuring communications']},
+  'culture-communications':{icon:'culture-communications',summary:"Culture isn't a slide in an onboarding deck, it's what people experience every day. We help translate stated values into the everyday language, rituals and messages that make culture legible across an organization.",includes:['Values translation and messaging','Internal campaigns and rituals','Culture audits','Recognition and storytelling programs']},
+  'leadership-messaging':{icon:'leadership-messaging',summary:"What leaders say, and how often, and in what tone, shapes how an entire organization understands its direction. We help executives communicate with clarity and consistency, from town halls to one-line updates.",includes:['Town hall and all-hands content','Executive memo and email frameworks','Leadership voice coaching','Cascading message architecture']},
+  'employee-engagement':{icon:'employee-engagement',summary:"Engaged employees are an organization's most credible advocates, and its most honest critics. We build the listening mechanisms and communication moments that keep that relationship two-way and trustworthy.",includes:['Engagement surveys and listening tours','Internal campaign design','Recognition communications','Feedback loop design']},
+  'organizational-narrative':{icon:'organizational-narrative',summary:"Every organization has an internal story about where it's been and where it's going, whether or not anyone has written it down. We help articulate that narrative so strategy, culture and communication all point the same direction.",includes:['Mission and vision articulation','Internal storytelling frameworks','Strategy cascade communications','Anniversary and milestone narratives']},
+  'crisis-protocol-design':{icon:'crisis-protocol-design',summary:"The first hour of a crisis is decided long before it happens, in the protocols, roles and decision trees built in advance. We design the playbooks that let an organization act fast without acting carelessly.",includes:['Crisis playbooks and decision trees','Roles and escalation chains','Holding statements library','Simulation and tabletop exercises']},
+  'risk-monitoring':{icon:'risk-monitoring',summary:"Most reputational crises were visible as a signal long before they became a headline. We build the monitoring systems that surface emerging risks across media, social and regulatory channels, early enough to act.",includes:['Media and social listening setup','Risk scoring and early-warning triggers','Regulatory and sector monitoring','Quarterly risk briefings']},
+  'spokesperson-training':{icon:'spokesperson-training',summary:"Under pressure, a spokesperson's preparation shows immediately, in their language, their composure and what they choose not to say. We train the people who will face media, regulators or the public when it matters most.",includes:['Media training and mock interviews','Message discipline coaching','On-camera and live-event prep','Crisis-specific scenario drills']},
+  'issue-management':{icon:'issue-management',summary:"An issue is a crisis that hasn't happened yet, and the window to manage it quietly is usually short. We track emerging issues and build the response strategy before they reach the media or social conversation.",includes:['Issue identification and tracking','Position papers and response strategy','Cross-functional issue task forces','Pre-emptive stakeholder briefings']},
+  'post-crisis-recovery':{icon:'post-crisis-recovery',summary:"What an organization does in the months after a crisis often determines whether it's remembered as a failure or a turning point. We design the recovery narrative and rebuild the trust that the crisis put at risk.",includes:['Recovery narrative and timeline','Trust rebuilding campaigns','Stakeholder re-engagement','Lessons-learned and protocol updates']}
 };
-
 (function(){
-  const overlay = document.getElementById('serviceModalOverlay');
-  const modal = overlay.querySelector('.service-modal');
-  const iconEl = document.getElementById('serviceModalIcon');
-  const eyebrowEl = document.getElementById('serviceModalEyebrow');
-  const titleEl = document.getElementById('serviceModalTitle');
-  const summaryEl = document.getElementById('serviceModalSummary');
-  const includesEl = document.getElementById('serviceModalIncludes');
-  const includesLabel = 'In practice';
-  let lastFocused = null;
-
-  document.querySelectorAll('.area-service').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const data = SERVICE_DETAILS[btn.dataset.service];
-      if (!data) return;
-      const card = btn.closest('.area-card');
-      eyebrowEl.textContent = card.querySelector('.area-maya').textContent.trim() + ' · ' + card.querySelector('.area-category').textContent.trim();
-      titleEl.textContent = btn.textContent.trim();
-      summaryEl.textContent = data.summary;
-      iconEl.className = 'service-modal-icon';
-      ['akin','ha','sakha'].forEach(c => { if (card.classList.contains(c)) iconEl.classList.add(c); });
-      iconEl.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-' + data.icon + '"></use></svg>';
-      includesEl.innerHTML = '<p class="service-modal-includes-label">' + includesLabel + '</p>' +
-        data.includes.map(i => '<div class="service-modal-include">' + i + '</div>').join('');
-      lastFocused = btn;
-      overlay.classList.add('open');
-      document.body.classList.add('modal-open');
-      modal.focus();
+  const o=document.getElementById('mo'),mc=o.querySelector('.mc');
+  const ic=document.getElementById('mcIc'),eye=document.getElementById('mcEye'),ti=document.getElementById('mcTitle'),su=document.getElementById('mcSum'),inc=document.getElementById('mcInc');
+  const accents={pekkin:'#2dbfad',akin:'#6ab0de',ha:'#5bbf7a',sakha:'#e8843a'};
+  let last=null;
+  document.querySelectorAll('.svc').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const d=SERVICE_DETAILS[btn.dataset.service];if(!d)return;
+      const card=btn.closest('.area');let ac='#2dbfad';
+      ['pekkin','akin','ha','sakha'].forEach(c=>{if(card.classList.contains(c))ac=accents[c];});
+      eye.textContent=card.querySelector('.maya').textContent.trim()+' · '+card.querySelector('.cat').textContent.trim();
+      ti.textContent=btn.textContent.trim();
+      su.textContent=d.summary;
+      ic.style.setProperty('--mc-ac',ac);ic.style.color=ac;
+      ic.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-'+d.icon+'"></use></svg>';
+      inc.innerHTML='<div class="mc-lbl">In practice</div>'+d.includes.map(i=>'<div class="mc-inc">'+i+'</div>').join('');
+      last=btn;o.classList.add('open');document.body.classList.add('modal-open');mc.focus();
     });
   });
-
-  function closeServiceModal(){
-    overlay.classList.remove('open');
-    document.body.classList.remove('modal-open');
-    if (lastFocused) lastFocused.focus();
-  }
-  document.getElementById('serviceModalClose').addEventListener('click', closeServiceModal);
-  overlay.addEventListener('click', e => { if (e.target === overlay) closeServiceModal(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && overlay.classList.contains('open')) closeServiceModal(); });
+  function close(){o.classList.remove('open');document.body.classList.remove('modal-open');if(last)last.focus();}
+  document.getElementById('mcX').addEventListener('click',close);
+  o.addEventListener('click',e=>{if(e.target===o)close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&o.classList.contains('open'))close();});
 })();
-</script>
 
+const c=document.getElementById('net'),x=c.getContext('2d');let W,H,DPR;
+function size(){DPR=Math.min(devicePixelRatio||1,2);const r=c.parentElement.getBoundingClientRect();W=c.width=r.width*DPR;H=c.height=r.height*DPR;c.style.width=r.width+'px';c.style.height=r.height+'px';}
+size();addEventListener('resize',size);
+const N=42,nodes=[];
+for(let i=0;i<N;i++)nodes.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.16*DPR,vy:(Math.random()-.5)*.16*DPR,r:(Math.random()*1.5+1)*DPR});
+const LINK=160*DPR;let waves=[];
+c.parentElement.addEventListener('pointerdown',e=>{const r=c.getBoundingClientRect();waves.push({x:(e.clientX-r.left)*DPR,y:(e.clientY-r.top)*DPR,r:0,a:1})});
+function tick(){
+ x.clearRect(0,0,W,H);
+ for(const n of nodes){n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>W)n.vx*=-1;if(n.y<0||n.y>H)n.vy*=-1;}
+ for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){const a=nodes[i],b=nodes[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<LINK){x.strokeStyle='rgba(45,191,173,'+(0.12*(1-d/LINK))+')';x.lineWidth=DPR;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();}}
+ for(const n of nodes){x.fillStyle='rgba(45,191,173,.8)';x.beginPath();x.arc(n.x,n.y,n.r,0,7);x.fill();}
+ waves=waves.filter(w=>w.a>0);for(const w of waves){w.r+=6*DPR;w.a-=.012;x.strokeStyle='rgba(232,132,58,'+w.a+')';x.lineWidth=1.5*DPR;x.beginPath();x.arc(w.x,w.y,w.r,0,7);x.stroke();}
+ requestAnimationFrame(tick);
+}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)tick();else{for(const n of nodes){x.fillStyle='rgba(45,191,173,.8)';x.beginPath();x.arc(n.x,n.y,n.r,0,7);x.fill();}}
+</script>
 <script src="/assets/cookie.js" defer></script>
 </body>
 </html>
